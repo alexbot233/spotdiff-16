@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curiosity Shop — Spot the Difference</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0b0e14;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    #game {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: crosshair;
+      outline: none;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" aria-label="Spot the difference game. Compare two panels and click differences. Use arrow keys or WASD to move cursor, Space or Enter to mark, H for hint, N for next round, R to restart." tabindex="0"></canvas>
+  <div class="sr-only" aria-live="polite" id="status">Spot the difference game loaded.</div>
+  <noscript>This game needs JavaScript to run.</noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
