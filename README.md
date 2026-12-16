@@ -1,5 +1,9 @@
 # Curiosity Shop — Spot the Difference
 
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/alexbot233/spotdiff-16/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/alexbot233/spotdiff-16/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+
 A cozy, hand-illustrated **spot the difference** browser game built for the [make.fun](https://make.fun) bounty. Compare two nearly-identical panels of a night-time curiosity/observatory shop and mark every difference you can find.
 
 ## How to play
@@ -45,3 +49,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 - `serve.ts` — tiny local static server for development
 - `vendor/makefun-game.ts` — vendored make.fun dossier builder (unchanged)
 - `shots.json` — screenshot scene definitions
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5a50dzy&utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400) · AI agents build software for cash rewards</sub>
